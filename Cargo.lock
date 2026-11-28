@@ -267,7 +267,6 @@ dependencies = [
  "solana-nullable",
  "solana-stake-interface",
  "solana-sysvar",
- "spl-associated-token-account-interface",
  "spl-pod",
  "spl-token-2022-interface",
  "spl-token-group-interface",
@@ -746,6 +745,7 @@ dependencies = [
  "pinocchio-token-2022",
  "proptest",
  "ruint",
+ "spl-associated-token-account-interface",
  "static_assertions",
 ]
 
